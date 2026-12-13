@@ -1,0 +1,6 @@
+selenium
+pytest
+pytest-html
+pytest-order
+openpyxl
+webdriver-manager

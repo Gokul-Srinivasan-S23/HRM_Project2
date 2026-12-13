@@ -1,0 +1,62 @@
+2026-12-13 18:53:45,590 - INFO - test_login - Starting login test with multiple credentials from Excel.
+2026-12-13 18:53:45,591 - INFO - test_login - Testing username: Admin | Expected: Pass
+2026-12-13 18:53:52,572 - INFO - test_login - Login passed for Admin. Performing logout.
+2026-12-13 18:53:54,813 - INFO - test_login - Testing username: gokul123 | Expected: Fail
+2026-12-13 18:53:57,591 - INFO - test_login - Invalid login rejected for gokul123: Invalid credentials
+2026-12-13 18:53:57,591 - INFO - test_login - Testing username: srini234 | Expected: Fail
+2026-12-13 18:54:00,123 - INFO - test_login - Invalid login rejected for srini234: Invalid credentials
+2026-12-13 18:54:00,123 - INFO - test_login - Login test passed for all datasets.
+2026-12-13 18:54:05,381 - INFO - test_home_url - Starting home URL accessibility test.
+2026-12-13 18:54:10,040 - INFO - test_home_url - Home URL accessibility test passed.
+2026-12-13 18:54:14,356 - INFO - test_login_fields - Starting login fields visibility test.
+2026-12-13 18:54:18,806 - INFO - test_login_fields - Login fields test passed.
+2026-12-13 18:54:23,174 - INFO - test_main_menu - Starting main menu items test.
+2026-12-13 18:54:29,926 - INFO - test_main_menu - Verified menu item: Admin
+2026-12-13 18:54:31,287 - INFO - test_main_menu - Verified menu item: PIM
+2026-12-13 18:54:32,696 - INFO - test_main_menu - Verified menu item: Leave
+2026-12-13 18:54:34,355 - INFO - test_main_menu - Verified menu item: Time
+2026-12-13 18:54:35,899 - INFO - test_main_menu - Verified menu item: Recruitment
+2026-12-13 18:54:37,530 - INFO - test_main_menu - Verified menu item: My Info
+2026-12-13 18:54:39,012 - INFO - test_main_menu - Verified menu item: Performance
+2026-12-13 18:54:40,124 - INFO - test_main_menu - Verified menu item: Dashboard
+2026-12-13 18:54:40,125 - INFO - test_main_menu - Main menu items test passed.
+2026-12-13 18:54:44,633 - INFO - test_create_user - Starting create user and login test.
+2026-12-13 18:54:57,626 - INFO - test_create_user - Created new user: empuser1797168290
+2026-12-13 18:55:02,379 - INFO - test_create_user - Create user and login test passed.
+2026-12-13 18:55:06,747 - INFO - test_verify_user - Starting verify user in list test.
+2026-12-13 18:55:17,616 - INFO - test_verify_user - Verify user test passed for 'empuser1797168290'.
+2026-12-13 18:55:24,434 - INFO - test_forgot_password - Starting forgot password test.
+2026-12-13 18:55:30,678 - INFO - test_forgot_password - Forgot password response: Reset password link was not sent
+2026-12-13 18:55:30,685 - INFO - test_forgot_password - Forgot password test passed.
+2026-12-13 18:55:35,000 - INFO - test_my_info - Starting My Info sub-menu test.
+2026-12-13 18:55:43,955 - INFO - test_my_info - Verified My Info tab: Personal Details
+2026-12-13 18:55:45,029 - INFO - test_my_info - Verified My Info tab: Contact Details
+2026-12-13 18:55:46,110 - INFO - test_my_info - Verified My Info tab: Emergency Contacts
+2026-12-13 18:55:47,190 - INFO - test_my_info - Verified My Info tab: Dependents
+2026-12-13 18:55:48,317 - INFO - test_my_info - Verified My Info tab: Immigration
+2026-12-13 18:55:49,458 - INFO - test_my_info - Verified My Info tab: Job
+2026-12-13 18:55:50,791 - INFO - test_my_info - Verified My Info tab: Salary
+2026-12-13 18:55:52,034 - INFO - test_my_info - Verified My Info tab: Report-to
+2026-12-13 18:55:53,167 - INFO - test_my_info - Verified My Info tab: Qualifications
+2026-12-13 18:55:54,282 - INFO - test_my_info - Verified My Info tab: Memberships
+2026-12-13 18:55:54,282 - INFO - test_my_info - My Info sub-menu test passed.
+2026-12-13 18:55:58,589 - INFO - test_assign_leave - Starting assign leave test.
+2026-12-13 18:56:06,416 - INFO - test_assign_leave - Trying leave assignment for date: 2026-14-12
+2026-12-13 18:56:10,926 - INFO - test_assign_leave - Trying leave assignment for date: 2026-15-12
+2026-12-13 18:56:15,898 - INFO - test_assign_leave - Trying leave assignment for date: 2026-16-12
+2026-12-13 18:56:21,343 - INFO - test_assign_leave - Trying leave assignment for date: 2026-17-12
+2026-12-13 18:56:26,217 - INFO - test_assign_leave - Trying leave assignment for date: 2026-18-12
+2026-12-13 18:56:31,220 - INFO - test_assign_leave - Trying leave assignment for date: 2026-21-12
+2026-12-13 18:56:35,581 - INFO - test_assign_leave - Trying leave assignment for date: 2026-22-12
+2026-12-13 18:56:39,922 - INFO - test_assign_leave - Trying leave assignment for date: 2026-23-12
+2026-12-13 18:56:44,778 - INFO - test_assign_leave - Trying leave assignment for date: 2026-24-12
+2026-12-13 18:56:49,029 - INFO - test_assign_leave - Trying leave assignment for date: 2026-25-12
+2026-12-13 18:56:54,429 - INFO - test_assign_leave - Trying leave assignment for date: 2026-28-12
+2026-12-13 18:56:59,221 - INFO - test_assign_leave - Trying leave assignment for date: 2026-29-12
+2026-12-13 18:57:03,688 - INFO - test_assign_leave - Trying leave assignment for date: 2026-30-12
+2026-12-13 18:57:08,205 - INFO - test_assign_leave - Trying leave assignment for date: 2026-31-12
+2026-12-13 18:57:13,063 - INFO - test_assign_leave - Leave assigned for employee: Ranga Akunuri
+2026-12-13 18:57:17,909 - INFO - test_assign_leave - Assign leave test passed.
+2026-12-13 18:57:23,541 - INFO - test_claim - Starting submit claim test.
+2026-12-13 18:57:54,843 - INFO - test_claim - Claim submitted: Successfully Saved
+2026-12-13 18:57:56,913 - INFO - test_claim - Submit claim test passed.
