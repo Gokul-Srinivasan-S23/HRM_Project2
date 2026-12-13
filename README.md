@@ -2,11 +2,11 @@
 
 ## Overview
 
-This project automates functional testing for the OrangeHRM Demo web application (`https://opensource-demo.orangehrmlive.com`) using Python, Selenium WebDriver, and Pytest with the Page Object Model (POM).
+This project tests the OrangeHRM Demo website (`https://opensource-demo.orangehrmlive.com`) using Python, Selenium, and Pytest.
 
 ## Objective
 
-The objective of this project is to test main OrangeHRM features like login, menu navigation, user creation, user search, forgot password, my info, leave assignment, claim submission, and logout.
+The goal of this project is to automate basic OrangeHRM user actions like login, menu checks, user creation, user search, forgot password, my info, leave assignment, claim submission, and logout.
 
 ## Technologies Used
 
@@ -14,10 +14,29 @@ The objective of this project is to test main OrangeHRM features like login, men
 - Selenium WebDriver
 - Pytest
 - Pytest-HTML
+- Pytest-Order
 - OpenPyXL
 - WebDriver Manager
 
-## Project Structure
+## Features
+
+- Uses Page Object Model (POM) so page locators and test code stay separate
+- Reads multiple login credentials from an Excel file (`testData/LoginData.xlsx`)
+- Supports Chrome, Firefox, and Edge browsers
+- Uses explicit waits for page elements
+- Saves test logs (`reports/automation.log`) and HTML test reports (`reports/report.html`)
+
+## Project Architecture
+
+The project is split into simple folders so each part has one job:
+
+- `config/` stores the website URL, login details, browser name, and wait time
+- `pages/` holds one class per page with its locators and actions, all using common wait helpers from `base_page.py`
+- `testData/` holds the Excel file used for login tests
+- `tests/` holds the 10 Pytest test scripts run in order (`1` to `10`)
+- `utilities/` holds helper scripts to read config, read Excel data, and write logs
+- `reports/` stores the generated HTML report and `automation.log`
+- `conftest.py` opens the browser before each test and closes it after the test finishes
 
 ```text
 HRM/
@@ -58,7 +77,7 @@ HRM/
 └── README.md
 ```
 
-## Setup
+## Setup and Usage
 
 1. Install required packages:
    ```bash
